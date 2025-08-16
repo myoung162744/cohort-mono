@@ -1,0 +1,11 @@
+{
+  "name": "cohort-mono",
+  "private": true,
+  "packageManager": "pnpm@10.11.0",
+  "scripts": {
+    "dev": "pnpm -r --parallel --filter ./apps/* run dev",
+    "build": "pnpm -r --filter ./apps/* run build",
+    "register-commands": "pnpm --filter @cohort/bot run register"
+  }
+}
+
